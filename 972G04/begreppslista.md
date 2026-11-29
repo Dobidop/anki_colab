@@ -255,13 +255,35 @@ Det kan ge nya statushierarkier men också göra olikhet till norm.
 
 ### Vad är subtil exkludering?
 <!-- anki: 0ee4f15c -->
-> källa: ⚠ Kasselias Wiltgren (2020) var inte läsbar (publicera.kb.se blockerade hämtningen) · lärandemål: inkluderar och exkluderar, sorterar och kategoriserar
+> källa: Kasselias Wiltgren (2020, s. 50, 64) · lärandemål: inkluderar och exkluderar, sorterar och kategoriserar
 
-**Svar:** Exkludering som inte sker genom öppen utestängning utan genom
-vardagliga, ofta välmenande handlingar och förväntningar: t.ex. att
-högpresterande elever med utländsk bakgrund inte förväntas vara högpresterande,
-osynliggörs eller ifrågasätts, och därmed inte fullt räknas som delaktiga trots
-goda resultat. Kontrollera mot artikelns egen definition.
+**Svar:** *(polite exclusion)* Glappet mellan *formell* och *social* inkludering.
+Högpresterande elever med utländsk bakgrund accepteras och deltar formellt, men
+utestängs socialt genom mikroaggressioner: korta, enstaviga svar, ingen
+ögonkontakt, ingen som tar initiativ till samtal eller hälsar, kodväxling. Ingen
+är öppet elak, så exkluderingen ger "inga legitima anledningar till protester".
+Lärarna förklarade segregeringen som olyckliga omständigheter och agerade inte.
+Inkludering kan alltså inte reduceras till att elever sitter under samma tak.
+
+### Vad är mikroaggressioner?
+<!-- anki: 66404245 -->
+> källa: Kasselias Wiltgren (2020, s. 52) (Sue, 2010) · lärandemål: inkluderar och exkluderar, sorterar och kategoriserar
+
+**Svar:** Ett begrepp från kritiska rasstudier för en subtil form av rasism:
+vardagliga verbala och icke-verbala nedsättande handlingar mot minoriteter. De
+saknar ofta onda avsikter och är ibland outtalade, så de verkar harmlösa och är
+svåra att ifrågasätta. En enskild mikroaggression kan vara liten, men upprepade
+kan de kulminera i diskriminering.
+
+### Vad är symboliska gränser?
+<!-- anki: 371380f1 -->
+> källa: Kasselias Wiltgren (2020, s. 51) (Lamont & Molnár, 2002) · lärandemål: inkluderar och exkluderar, sorterar och kategoriserar
+
+**Svar:** Gränser vi drar för att kategorisera omvärlden och människor, t.ex.
+efter etnicitet, kön och klass, och som avgör vem som räknas till gemenskapen och
+får status och resurser. När enighet råder kring dem kan de övergå i *sociala*
+gränser som begränsar grupper och individer. Svenskhet beskrivs i artikeln som en
+sådan gräns: det handlar om hur man uppfattas av andra, inte om var man är född.
 
 ### Vad är skillnaden mellan jämlikhet och likvärdighet?
 <!-- anki: f993a8ed -->
