@@ -35,6 +35,7 @@ uppdateras och nya kort läggs till, och din repetitionshistorik finns kvar.
 | `LiU::972G03::Begreppslista` | Kursens begreppslista svenska–engelska, med definitioner ur McMillans ordlista |
 | `LiU::972G03::Föreläsningar` | Begrepp ur de inspelade föreläsningarna |
 | `LiU::972G03::Litteratur` | Kort ur kurslitteraturen |
+| `LiU::972G04::Begreppslista` | Centrala begrepp ur UK4:s texter, föreläsningsbilder och seminarieinstruktioner |
 | `LiU::972G17::Begreppslista` | Studiehandledningens begreppslista |
 | `LiU::972G17::Luiselli` | Luiselli m.fl. (2005), artikeluppgiften |
 
